@@ -2,7 +2,6 @@
 using System.Threading.Tasks;
 using System.IO.Ports;
 using brom.Modbus;
-using BromDomain;
 
 namespace brom.DCSource;
 public class ModbusIDEAL : IDCSource, IDisposable

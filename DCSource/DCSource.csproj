@@ -2,7 +2,6 @@
 
   <ItemGroup>
     <ProjectReference Include="..\ModbusSerialIO\ModbusSerialIO.csproj" />
-    <ProjectReference Include="..\BromDomain\BromDomain.csproj" />
   </ItemGroup>
 
   <PropertyGroup>
