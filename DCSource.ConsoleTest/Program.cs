@@ -9,8 +9,8 @@ source.Connect("/dev/ttyUSB.2");
 
 for (int i = 0; i < 1; i++)
 {
-    Console.WriteLine($"Ток {source.ReadCurrent(id) * (200f / 1024f)}");
-    Console.WriteLine($"Напряжение {source.ReadVoltage(id) * (15f / 1024f)}");
+    Console.WriteLine($"Ток {source.ReadCurrent(id) * (50f / 1024f)}");
+    Console.WriteLine($"Напряжение {source.ReadVoltage(id) * (24f / 1024f)}");
 }
 
 source.Auto(id);
@@ -23,14 +23,14 @@ source.SetUp(id,false);
 // source.WriteCurrent(id, val);
 // Console.WriteLine($"Задаем {cur}");
 
-var volt = 0f;
- var val = (short)(volt / (15f / 4095f));
- source.WriteVoltage(id, val);
+// var volt = 0f;
+//  var val = (short)(volt / (15f / 4095f));
+//  source.WriteVoltage(id, val);
 
-Console.WriteLine($"Задаем {volt}");
+// Console.WriteLine($"Задаем {volt}");
 
-Console.WriteLine($"Ток {source.ReadCurrent(id) * (200f / 1024f)}");
-Console.WriteLine($"Напряжение {source.ReadVoltage(id) * (15f / 1024f)}");
+// Console.WriteLine($"Ток {source.ReadCurrent(id) * (200f / 1024f)}");
+// Console.WriteLine($"Напряжение {source.ReadVoltage(id) * (15f / 1024f)}");
 
 
 
